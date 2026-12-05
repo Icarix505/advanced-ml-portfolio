@@ -1,0 +1,28 @@
+{
+  "alpha": 0.18,
+  "gamma": 0.96,
+  "epsilon_start": 0.85,
+  "epsilon_end": 0.05,
+  "episodes_per_seed": 350,
+  "training_seeds": [
+    11,
+    23,
+    37,
+    51,
+    71
+  ],
+  "development_seeds": [
+    100011,
+    100023,
+    100037,
+    100051,
+    100071
+  ],
+  "action_rng_seed": 11,
+  "q_table_shape": [
+    9,
+    2,
+    3
+  ],
+  "q_table_sha256": "61cce1915bd5798f53c22529c9dbdca52b38c2c946a5b186e28e2d777f19738e"
+}

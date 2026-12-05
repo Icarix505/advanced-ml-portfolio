@@ -1,0 +1,38 @@
+{
+  "origins": [
+    1250,
+    1310,
+    1370
+  ],
+  "horizon": 14,
+  "models": {
+    "seasonal_naive": "lag-7",
+    "ets": "additive trend+season, period 7",
+    "sarima": "SARIMA(1,1,1)(1,0,1,7)"
+  },
+  "primary_metric": "MAE (sMAPE en diagnostic)",
+  "mae_mean": {
+    "sarima": 6.136,
+    "ets": 6.165,
+    "seasonal_naive": 7.286
+  },
+  "best_development_model": "sarima",
+  "sarima_gap_to_best": 0.0,
+  "rule": "SARIMA retenu seulement si MAE moyen a moins de 5 pct du meilleur ; sinon repli sur le meilleur",
+  "sarima_released": true,
+  "selected": "sarima",
+  "fallback": "ets",
+  "limits": [
+    "3 origines et 42 cas dependants seulement",
+    "Ljung-Box non rejete != preuve d independance",
+    "demande censuree par les ruptures"
+  ],
+  "versions": {
+    "python": "3.12.15",
+    "statsmodels": "0.15.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3"
+  },
+  "runtime_seconds": 3.9,
+  "warnings_total": 0
+}

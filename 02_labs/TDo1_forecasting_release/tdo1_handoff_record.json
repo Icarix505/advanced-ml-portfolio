@@ -1,0 +1,32 @@
+{
+  "artifact": "02_labs/TDo1_forecasting_release/final_forecast.csv",
+  "sha256": "303904c809d0cf2c2c43e3abc2f746c9f38cf327d6a175541a6ee356b1506fa2",
+  "model": "SARIMA(1,1,1)(1,0,1,7)",
+  "fallback": "ets",
+  "training_window": [
+    "2023-01-01",
+    "2026-12-03"
+  ],
+  "horizon_dates": [
+    "2026-12-04",
+    "2026-12-31"
+  ],
+  "final_fit_converged": true,
+  "final_fit_warnings": 0,
+  "interval_summary_dev": {
+    "80%": {
+      "nominal": 0.8,
+      "coverage": 0.857,
+      "mean_width": 23.9,
+      "n_cases": 42
+    },
+    "95%": {
+      "nominal": 0.95,
+      "coverage": 1.0,
+      "mean_width": 36.55,
+      "n_cases": 42
+    }
+  },
+  "sarima_gap_to_best": 0.0,
+  "protected_targets_in_artifact": false
+}
